@@ -25,7 +25,7 @@ jobs:
         uses: cypress-io/github-action@v6
         with:
           install: false
-          start: npm run dev -- --host 127.0.0.1
+          start: npm run dev -- --host 0.0.0.0 --strictPort
           wait-on: 'http://127.0.0.1:5173'
           browser: chrome
 
